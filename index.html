@@ -1,12 +1,13 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>MPPT Dashboard</title>
-    <link rel="icon" type="image/png" href="inglo-logo.png" />
+<!DOCTYPE html>
+<!DOCTYPE html>
 
-    <style>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MPPT Dashboard</title>
+<link href="inglo-logo.png" rel="icon" type="image/png"/>
+<style>
       :root {
         --bg: #0d223f;
         --panel: #0d2547;
@@ -1122,8 +1123,10 @@
 
     
 
-      /* INGLO MPPT – selected interaction polish
-         Visual-only CSS: existing HTML IDs, handlers and logic stay intact. */
+      /* ==========================================================
+         INGLO MPPT – selected interaction polish
+         Visual-only CSS: existing HTML IDs, handlers and logic stay intact.
+         ========================================================== */
       .settings-btn,
       .theme-btn,
       .dashboard-toolbar .apply-btn,
@@ -1640,8 +1643,11 @@
         }
       }
 
- /* GRAPHITE PROFESSIONAL — visual layer only
-   Existing data, handlers, API routes and controls are retained.*/
+    
+/* =========================================================
+   GRAPHITE PROFESSIONAL — visual layer only
+   Existing data, handlers, API routes and controls are retained.
+   ========================================================= */
 :root {
   --bg:#080d15; --panel:#111923; --panel2:#1b2632; --line:#293542;
   --text:#f2f5f8; --muted:#9aa8b6; --accent:#f59e0b; --blue:#60a5fa;
@@ -1812,8 +1818,10 @@ header {
 
 
 
-/* RESPONSIVE VIEWPORT FIX — layout sizing only
-   Keeps all existing HTML, API calls, controls and handlers. */
+/* =========================================================
+   RESPONSIVE VIEWPORT FIX — layout sizing only
+   Keeps all existing HTML, API calls, controls and handlers.
+   ========================================================= */
 html {
   width: 100%;
   min-width: 320px;
@@ -2271,304 +2279,542 @@ header {
   display: block;
 }
 
+    
+/* =========================================================
+   REFINED LIGHT MODE (Clean Crisp Neutrals + Restrained Emerald & Slate)
+   Dark mode remains 100% untouched.
+   ========================================================= */
+:root[data-theme="light"] {
+  --bg: #f8fafc;
+  --panel: #ffffff;
+  --panel2: #f1f5f9;
+  --line: #e2e8f0;
+  --text: #0f172a;
+  --muted: #64748b;
+  --accent: #059669;
+  --blue: #2563eb;
+  --warn: #d97706;
+  --danger: #e11d48;
+  --good: #10b981;
+  --surface-soft: #f8fafc;
+  --surface-raised: #f1f5f9;
+  --table-head: #f1f5f9;
+  --table-row-a: #ffffff;
+  --table-row-b: #f8fafc;
+  --hover: #f1f5f9;
+  --selected: #ecfdf5;
+  --accent-ink: #ffffff;
+  --code-bg: #f1f5f9;
+  --code-text: #1e293b;
+}
+
+:root[data-theme="light"] body {
+  background:
+    radial-gradient(circle at 12% 0%, rgba(14, 165, 233, 0.045), transparent 36%),
+    radial-gradient(circle at 88% 4%, rgba(16, 185, 129, 0.04), transparent 36%),
+    #f4f7fa;
+  color: var(--text);
+}
+
+:root[data-theme="light"] header {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+}
+
+:root[data-theme="light"] .brand-title {
+  color: #0f172a;
+}
+
+:root[data-theme="light"] .sub {
+  color: #64748b;
+}
+
+:root[data-theme="light"] .status {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  color: #334155;
+}
+
+:root[data-theme="light"] .theme-btn,
+:root[data-theme="light"] .settings-btn {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+}
+
+:root[data-theme="light"] .theme-btn:hover,
+:root[data-theme="light"] .settings-btn:hover {
+  background: #f1f5f9;
+  border-color: #059669;
+  color: #059669;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.06);
+}
+
+:root[data-theme="light"] .dashboard-toolbar {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.03);
+}
+
+:root[data-theme="light"] .dashboard-toolbar .filter-field label {
+  color: #334155;
+  font-weight: 600;
+}
+
+:root[data-theme="light"] .dashboard-toolbar input {
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+}
+
+:root[data-theme="light"] .dashboard-toolbar input:hover,
+:root[data-theme="light"] .dashboard-toolbar input:focus {
+  border-color: #059669;
+  box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.10);
+}
+
+:root[data-theme="light"] .dashboard-toolbar .apply-btn {
+  background: #059669;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(5, 150, 105, 0.20);
+}
+
+:root[data-theme="light"] .dashboard-toolbar .apply-btn:hover:not(:disabled) {
+  background: #047857;
+  box-shadow: 0 4px 12px rgba(5, 150, 105, 0.25);
+}
+
+:root[data-theme="light"] .dashboard-toolbar .secondary {
+  background: #f8fafc;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+}
+
+:root[data-theme="light"] .dashboard-toolbar .secondary:hover:not(:disabled),
+:root[data-theme="light"] .dashboard-toolbar .export-btn:hover:not(:disabled) {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+  color: #0f172a;
+}
+
+/* Metric Cards - Crisp white surfaces with subtle semantic icon accents */
+:root[data-theme="light"] .metric-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.035);
+}
+
+:root[data-theme="light"] .metric-card:nth-child(1) .metric-icon {
+  background: #fef3c7;
+  color: #d97706;
+}
+:root[data-theme="light"] .metric-card:nth-child(2) .metric-icon {
+  background: #e0f2fe;
+  color: #0284c7;
+}
+:root[data-theme="light"] .metric-card:nth-child(3) .metric-icon {
+  background: #d1fae5;
+  color: #059669;
+}
+:root[data-theme="light"] .metric-card:nth-child(4) .metric-icon {
+  background: #fee2e2;
+  color: #dc2626;
+}
+:root[data-theme="light"] .metric-card:nth-child(5) .metric-icon {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+:root[data-theme="light"] .metric-card:nth-child(6) .metric-icon {
+  background: #f1f5f9;
+  color: #334155;
+}
+
+:root[data-theme="light"] .metric-label {
+  color: #64748b;
+  font-weight: 600;
+}
+
+:root[data-theme="light"] .metric-value {
+  color: #0f172a;
+}
+
+:root[data-theme="light"] .metric-value small {
+  color: #475569;
+}
+
+:root[data-theme="light"] .metric-sub {
+  color: #94a3b8;
+}
+
+/* Trend Panels & SVG Charts in Light Mode */
+:root[data-theme="light"] .trend-panel {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.035);
+}
+
+:root[data-theme="light"] .trend-title {
+  color: #0f172a;
+}
+
+:root[data-theme="light"] .trend-legend {
+  color: #64748b;
+}
+
+:root[data-theme="light"] .chart-gridline {
+  stroke: #e2e8f0;
+}
+
+:root[data-theme="light"] .chart-label {
+  fill: #64748b;
+}
+
+/* Voltage Trends: Crisp Blue (PV) & Emerald Accent (Battery) */
+:root[data-theme="light"] #voltageChart .chart-line-a {
+  stroke: #2563eb;
+}
+:root[data-theme="light"] #voltageChart .chart-point-a {
+  fill: #2563eb;
+}
+:root[data-theme="light"] #voltageChart .chart-line-b {
+  stroke: #059669;
+}
+:root[data-theme="light"] #voltageChart .chart-point-b {
+  fill: #059669;
+}
+
+/* Temperature Trend: Warm Amber-Orange */
+:root[data-theme="light"] #temperatureChart .chart-line-a {
+  stroke: #f59e0b;
+}
+:root[data-theme="light"] #temperatureChart .chart-point-a {
+  fill: #f59e0b;
+}
+
+/* Recent Telemetry Table & Settings Drawer in Light Mode */
+:root[data-theme="light"] .combined-panel,
+:root[data-theme="light"] .settings-panel {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+}
+
+:root[data-theme="light"] .combined-panel .panel-head,
+:root[data-theme="light"] .settings-head,
+:root[data-theme="light"] .config-section {
+  border-color: #e2e8f0;
+}
+
+:root[data-theme="light"] .combined-panel .panel-head h2 {
+  color: #0f172a;
+}
+
+:root[data-theme="light"] .combined-panel .badge {
+  color: #64748b;
+}
+
+:root[data-theme="light"] .combined-panel th {
+  background: #f8fafc;
+  color: #475569;
+  border-color: #e2e8f0;
+}
+
+:root[data-theme="light"] .combined-panel td {
+  border-bottom-color: #f1f5f9;
+  color: #1e293b;
+}
+
+:root[data-theme="light"] .combined-panel tbody tr:nth-child(odd) td {
+  background: #ffffff;
+}
+
+:root[data-theme="light"] .combined-panel tbody tr:nth-child(even) td {
+  background: #f8fafc;
+}
+
+:root[data-theme="light"] .combined-panel tbody tr:hover td {
+  background: #f1f5f9;
+}
+
+:root[data-theme="light"] .selected td {
+  background: #ecfdf5 !important;
+  box-shadow:
+    inset 0 1px 0 rgba(5, 150, 105, 0.25),
+    inset 0 -1px 0 rgba(5, 150, 105, 0.25);
+}
+
+:root[data-theme="light"] .table-pagination {
+  background: #f8fafc;
+  border-top-color: #e2e8f0;
+}
+
+:root[data-theme="light"] .table-pagination button {
+  background: #ffffff;
+  border-color: #cbd5e1;
+  color: #334155;
+}
+
+:root[data-theme="light"] .table-pagination button:hover:not(:disabled) {
+  border-color: #059669;
+  color: #059669;
+}
+
+:root[data-theme="light"] .table-pagination button.active {
+  background: #059669;
+  border-color: #059669;
+  color: #ffffff;
+}
+
+:root[data-theme="light"] .date-option {
+  background: #f8fafc;
+  border-color: #e2e8f0;
+  color: #475569;
+}
+
+:root[data-theme="light"] .date-option.active {
+  background: #ecfdf5;
+  border-color: #059669;
+  color: #064e3b;
+}
+
+:root[data-theme="light"] .config-field input,
+:root[data-theme="light"] .config-field select,
+:root[data-theme="light"] #lastUpdatedConfig {
+  background: #f8fafc !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+:root[data-theme="light"] .config-update-btn {
+  background: #059669;
+  color: #ffffff;
+}
+
+:root[data-theme="light"] .config-update-btn:hover:not(:disabled) {
+  background: #047857;
+}
+
+:root[data-theme="light"] .page-footer {
+  border-top-color: #e2e8f0;
+  color: #64748b;
+}
+
+.legend-pv { background: #f59e0b; }
+.legend-bat { background: #9aa9b7; }
+.legend-temp { background: #f59e0b; }
+:root[data-theme="light"] .legend-pv { background: #2563eb; }
+:root[data-theme="light"] .legend-bat { background: #059669; }
+:root[data-theme="light"] .legend-temp { background: #f59e0b; }
+
     </style>
-    <script src="https://cdn.jsdelivr.net/npm/exceljs/dist/exceljs.min.js"></script>
-    <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
-  </head>
-  <body>
-    <div class="wrap">
-      <div class="app-layout" id="appLayout">
-        <main class="main-content">
-          <header>
-            <div class="brand">
-              <img class="brand-logo" src="inglo-logo (2).png" />
-              <div class="brand-text">
-                <h1 class="brand-title">MPPT Dashboard</h1>
-                <div class="sub">Smart Energy. Smarter Control</div>
-              </div>
-            </div>
-            <div class="header-actions">
-              <div class="status">
-                <span id="dot" class="dot"></span
-                ><span id="status">Connecting...</span>
-              </div>
-              <button
-                class="theme-btn"
-                id="themeToggle"
-                onclick="toggleTheme()"
-                title="Switch to light theme"
-                aria-label="Switch to light theme"
-              >
-                ◐</button
-              ><button
-                class="settings-btn"
-                onclick="toggleSettings()"
-                title="Open settings"
-                aria-label="Open settings"
-              >
+<script src="https://cdn.jsdelivr.net/npm/exceljs/dist/exceljs.min.js"></script>
+<script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+</head>
+<body>
+<div class="wrap">
+<div class="app-layout" id="appLayout">
+<main class="main-content">
+<header>
+<div class="brand">
+<img class="brand-logo" src="inglo-logo (2).png"/>
+<div class="brand-text">
+<h1 class="brand-title">MPPT Dashboard</h1>
+<div class="sub">Smart Energy. Smarter Control</div>
+</div>
+</div>
+<div class="header-actions">
+<div class="status">
+<span class="dot" id="dot"></span><span id="status">Connecting...</span>
+</div>
+<button aria-label="Switch to light theme" class="theme-btn" id="themeToggle" onclick="toggleTheme()" title="Switch to light theme">
+                ◐</button><button aria-label="Open settings" class="settings-btn" onclick="toggleSettings()" title="Open settings">
                 ⚙
               </button>
-            </div>
-          </header>
-
-          <div class="toolbar dashboard-toolbar">
-            <input
-              id="apiUrl"
-              type="hidden"
-              value="https://mppt-backend.getvoroa.com/api/telemetry"
-            />
-            <div class="filter-field">
-              <label for="dateFromTop">From Date</label
-              ><input type="date" id="dateFromTop" />
-            </div>
-            <div class="filter-field">
-              <label for="dateToTop">To Date</label
-              ><input type="date" id="dateToTop" />
-            </div>
-            <div class="filter-field imei-field">
-              <label for="imeiInput">IMEI / Search</label
-              ><input
-                id="imeiInput"
-                type="text"
-                value=""
-                placeholder="Enter IMEI or keyword"
-              />
-            </div>
-            <button class="apply-btn" onclick="applyTopFilter()">
+</div>
+</header>
+<div class="toolbar dashboard-toolbar">
+<input id="apiUrl" type="hidden" value="https://mppt-backend.getvoroa.com/api/telemetry"/>
+<div class="filter-field">
+<label for="dateFromTop">From Date</label><input id="dateFromTop" type="date"/>
+</div>
+<div class="filter-field">
+<label for="dateToTop">To Date</label><input id="dateToTop" type="date"/>
+</div>
+<div class="filter-field imei-field">
+<label for="imeiInput">IMEI / Search</label><input id="imeiInput" placeholder="Enter IMEI or keyword" type="text" value=""/>
+</div>
+<button class="apply-btn" onclick="applyTopFilter()">
               Apply Filter
             </button>
-            <button class="secondary" onclick="clearTopFilter()">Clear</button>
-            <button class="secondary export-btn" onclick="exportExcel()">
-              ⇩&nbsp; Export Excel
+<button class="secondary" onclick="clearTopFilter()">Clear</button>
+<button class="secondary export-btn" onclick="exportExcel()">
+              ⇩  Export Excel
             </button>
-          </div>
-
-          
-          <section class="graphite-overview" aria-label="Live telemetry overview">
-            <div class="metric-grid">
-              <article class="metric-card"><span class="metric-icon metric-icon-battery" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="16" height="10" rx="2" /><line x1="21" y1="10" x2="21" y2="14" /><line x1="7" y1="10.5" x2="7" y2="13.5" /><line x1="11" y1="10.5" x2="11" y2="13.5" /><line x1="15" y1="10.5" x2="15" y2="13.5" /></svg></span><div class="metric-copy"><span class="metric-label">Battery Voltage</span><strong class="metric-value" id="metricBattery">— <small>V</small></strong><div class="metric-sub">Latest reading</div></div></article>
-              <article class="metric-card"><span class="metric-icon metric-icon-pv" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6.5 5 17.5 5 21 15 3 15" /><line x1="12" y1="5" x2="12" y2="15" /><line x1="4.75" y1="10" x2="19.25" y2="10" /><line x1="12" y1="15" x2="12" y2="19" /><line x1="8" y1="19" x2="16" y2="19" /></svg></span><div class="metric-copy"><span class="metric-label">PV Voltage</span><strong class="metric-value" id="metricPv">— <small>V</small></strong><div class="metric-sub">Solar input</div></div></article>
-              <article class="metric-card"><span class="metric-icon metric-icon-power" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 4.5 13.5 11.5 13.5 10.5 22 19.5 10.5 12.5 10.5 13 2" /></svg></span><div class="metric-copy"><span class="metric-label">PV Power</span><strong class="metric-value" id="metricPower">— <small>W</small></strong><div class="metric-sub">Generated power</div></div></article>
-              <article class="metric-card"><span class="metric-icon">♨</span><div class="metric-copy"><span class="metric-label">Temperature</span><strong class="metric-value" id="metricTemp">— <small>°C</small></strong><div class="metric-sub">Controller temperature</div></div></article>
-              <article class="metric-card"><span class="metric-icon metric-icon-efficiency" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M 3.5 16.5 A 8.5 8.5 0 0 1 20.5 16.5" /><line x1="6.2" y1="10.2" x2="7.5" y2="11.5" /><line x1="12" y1="8" x2="12" y2="9.8" /><line x1="17.8" y1="10.2" x2="16.5" y2="11.5" /><line x1="12" y1="16.5" x2="16.2" y2="11.8" /><circle cx="12" cy="16.5" r="1.6" fill="currentColor" stroke="none" /></svg></span><div class="metric-copy"><span class="metric-label">Efficiency</span><strong class="metric-value" id="metricEfficiency">— <small>%</small></strong><div class="metric-sub">System performance</div></div></article>
-              <article class="metric-card"><span class="metric-icon metric-icon-load" aria-hidden="true"></span><div class="metric-copy"><span class="metric-label">Load Status</span><strong class="metric-value" id="metricLoad">—</strong><div class="metric-sub" id="metricLoadSub">Latest state</div></div></article>
-            </div>
-            <div class="trend-grid">
-              <section class="trend-panel">
-                <div class="trend-head"><span class="trend-title">Voltage Trends</span><div class="trend-legend"><span><i class="legend-dot" style="background:#f59e0b"></i>PV Voltage</span><span><i class="legend-dot" style="background:#9aa9b7"></i>Battery Voltage</span></div></div>
-                <svg class="trend-svg" id="voltageChart" viewBox="0 0 620 120" role="img" aria-label="PV and battery voltage trend chart"></svg>
-              </section>
-              <section class="trend-panel">
-                <div class="trend-head"><span class="trend-title">Temperature Trend</span><div class="trend-legend"><span><i class="legend-dot" style="background:#f59e0b"></i>Temperature</span></div></div>
-                <svg class="trend-svg" id="temperatureChart" viewBox="0 0 440 120" role="img" aria-label="Temperature trend chart"></svg>
-              </section>
-            </div>
-          </section>
-
-          <div id="filterMessage" class="error" style="display:none;"></div>
-          <section class="panel combined-panel" id="recordsPanel" style="display:none;">
-            <div class="panel-head">
-              <h2>MPPT Records &amp; Details</h2>
-              <span class="badge" id="recordCount">0 records</span>
-            </div>
-            <div id="tableError"></div>
-            <div class="table-wrap">
-              <table>
-                <thead>
-                  <tr>
-                    <th>Updated Time</th>
-                    <th>IMEI</th>
-                    <th>Bat V</th>
-                    <th>Bat A</th>
-                    <th>PV V</th>
-                    <th>PV Power</th>
-                    <th>Temp</th>
-                    <th>Efficiency</th>
-                    <th>Frame Slave</th>
-                    <th>Config Slave</th>
-                    <th>Fault</th>
-                    <th>Fault Status</th>
-                    <th>LVD</th>
-                    <th>Reconnect</th>
-                    <th>DTD</th>
-                    <th>Load Mode</th>
-                    <th>Load Command</th>
-                    <th>Load Status</th>
-                  </tr>
-                </thead>
-                <tbody id="rows"></tbody>
-              </table>
-            </div>
-            <div class="table-pagination" id="tablePagination" aria-label="Table pagination">
-              <button type="button" class="secondary" id="prevPageBtn" onclick="changePage(-1)">
+</div>
+<section aria-label="Live telemetry overview" class="graphite-overview">
+<div class="metric-grid">
+<article class="metric-card"><span aria-hidden="true" class="metric-icon metric-icon-battery"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" viewbox="0 0 24 24"><rect height="10" rx="2" width="16" x="3" y="7"></rect><line x1="21" x2="21" y1="10" y2="14"></line><line x1="7" x2="7" y1="10.5" y2="13.5"></line><line x1="11" x2="11" y1="10.5" y2="13.5"></line><line x1="15" x2="15" y1="10.5" y2="13.5"></line></svg></span><div class="metric-copy"><span class="metric-label">Battery Voltage</span><strong class="metric-value" id="metricBattery">— <small>V</small></strong><div class="metric-sub">Latest reading</div></div></article>
+<article class="metric-card"><span aria-hidden="true" class="metric-icon metric-icon-pv"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><polygon points="6.5 5 17.5 5 21 15 3 15"></polygon><line x1="12" x2="12" y1="5" y2="15"></line><line x1="4.75" x2="19.25" y1="10" y2="10"></line><line x1="12" x2="12" y1="15" y2="19"></line><line x1="8" x2="16" y1="19" y2="19"></line></svg></span><div class="metric-copy"><span class="metric-label">PV Voltage</span><strong class="metric-value" id="metricPv">— <small>V</small></strong><div class="metric-sub">Solar input</div></div></article>
+<article class="metric-card"><span aria-hidden="true" class="metric-icon metric-icon-power"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" viewbox="0 0 24 24"><polygon points="13 2 4.5 13.5 11.5 13.5 10.5 22 19.5 10.5 12.5 10.5 13 2"></polygon></svg></span><div class="metric-copy"><span class="metric-label">PV Power</span><strong class="metric-value" id="metricPower">— <small>W</small></strong><div class="metric-sub">Generated power</div></div></article>
+<article class="metric-card"><span class="metric-icon">♨</span><div class="metric-copy"><span class="metric-label">Temperature</span><strong class="metric-value" id="metricTemp">— <small>°C</small></strong><div class="metric-sub">Controller temperature</div></div></article>
+<article class="metric-card"><span aria-hidden="true" class="metric-icon metric-icon-efficiency"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24"><path d="M 3.5 16.5 A 8.5 8.5 0 0 1 20.5 16.5"></path><line x1="6.2" x2="7.5" y1="10.2" y2="11.5"></line><line x1="12" x2="12" y1="8" y2="9.8"></line><line x1="17.8" x2="16.5" y1="10.2" y2="11.5"></line><line x1="12" x2="16.2" y1="16.5" y2="11.8"></line><circle cx="12" cy="16.5" fill="currentColor" r="1.6" stroke="none"></circle></svg></span><div class="metric-copy"><span class="metric-label">Efficiency</span><strong class="metric-value" id="metricEfficiency">— <small>%</small></strong><div class="metric-sub">System performance</div></div></article>
+<article class="metric-card"><span aria-hidden="true" class="metric-icon metric-icon-load"></span><div class="metric-copy"><span class="metric-label">Load Status</span><strong class="metric-value" id="metricLoad">—</strong><div class="metric-sub" id="metricLoadSub">Latest state</div></div></article>
+</div>
+<div class="trend-grid">
+<section class="trend-panel">
+<div class="trend-head"><span class="trend-title">Voltage Trends</span><div class="trend-legend"><span><i class="legend-dot legend-pv"></i>PV Voltage</span><span><i class="legend-dot legend-bat"></i>Battery Voltage</span></div></div>
+<svg aria-label="PV and battery voltage trend chart" class="trend-svg" id="voltageChart" role="img" viewbox="0 0 620 120"></svg>
+</section>
+<section class="trend-panel">
+<div class="trend-head"><span class="trend-title">Temperature Trend</span><div class="trend-legend"><span><i class="legend-dot legend-temp"></i>Temperature</span></div></div>
+<svg aria-label="Temperature trend chart" class="trend-svg" id="temperatureChart" role="img" viewbox="0 0 440 120"></svg>
+</section>
+</div>
+</section>
+<div class="error" id="filterMessage" style="display:none;"></div>
+<section class="panel combined-panel" id="recordsPanel" style="display:none;">
+<div class="panel-head">
+<h2>Recent Telemetry</h2>
+<span class="badge" id="recordCount">0 records</span>
+</div>
+<div id="tableError"></div>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Updated Time</th>
+<th>IMEI</th>
+<th>Bat V</th>
+<th>Bat A</th>
+<th>PV V</th>
+<th>PV Power</th>
+<th>Temp</th>
+<th>Efficiency</th>
+<th>Frame Slave</th>
+<th>Config Slave</th>
+<th>Fault</th>
+<th>Fault Status</th>
+<th>LVD</th>
+<th>Reconnect</th>
+<th>DTD</th>
+<th>Load Mode</th>
+<th>Load Command</th>
+<th>Load Status</th>
+</tr>
+</thead>
+<tbody id="rows"></tbody>
+</table>
+</div>
+<div aria-label="Table pagination" class="table-pagination" id="tablePagination">
+<button class="secondary" id="prevPageBtn" onclick="changePage(-1)" type="button">
                 ‹ Previous
               </button>
-              <div id="pageButtons"></div>
-              <button type="button" class="secondary" id="nextPageBtn" onclick="changePage(1)">
+<div id="pageButtons"></div>
+<button class="secondary" id="nextPageBtn" onclick="changePage(1)" type="button">
                 Next ›
               </button>
-            </div>
-          </section>
-        </main>
-        <aside class="settings-panel" id="settingsPanel">
-          <div class="settings-head">
-            <h2>Settings</h2>
-            <button class="close-settings" onclick="toggleSettings()">×</button>
-          </div>
-          <span class="setting-title">Date filter</span>
-          <div class="date-options">
-            <label class="date-option active"
-              ><input type="radio" name="dateFilter" value="all" checked /> All
-              Data</label
-            >
-            <label class="date-option"
-              ><input type="radio" name="dateFilter" value="today" />
-              Today</label
-            >
-            <label class="date-option"
-              ><input type="radio" name="dateFilter" value="week" /> This
-              week</label
-            >
-            <label class="date-option"
-              ><input type="radio" name="dateFilter" value="month" />
-              Month</label
-            >
-            <label class="date-option"
-              ><input type="radio" name="dateFilter" value="year" /> Year</label
-            >
-            <label class="date-option"
-              ><input type="radio" name="dateFilter" value="custom" /> Custom
-              filter</label
-            >
-          </div>
-          <div class="custom-date" id="customDate">
-            <div><label>From</label><input type="date" id="dateFrom" /></div>
-            <div><label>To</label><input type="date" id="dateTo" /></div>
-          </div>
-
-          <section class="config-section">
-            <h3>Configuration</h3>
-
-            <div class="config-grid">
-              <div class="config-field">
-                <label for="configLvd">LVD (V)</label>
-                <input
-                  id="configLvd"
-                  type="number"
-                  value="22.60"
-                  min="21.00"
-                  max="23.00"
-                  step="0.01"
-                  inputmode="decimal"
-                  placeholder="Enter LVD voltage"
-                  title="Allowed LVD range: 21.00–23.00 V"
-                />
-                <small style="font-size:10px;color:var(--muted);">Range: 21.00–23.00 V</small>
-              </div>
-
-              <div class="config-field">
-                <label for="configReconnect">RECONNECT (V)</label>
-                <input
-                  id="configReconnect"
-                  type="number"
-                  value="24.00"
-                  min="23.00"
-                  max="25.00"
-                  step="0.01"
-                  inputmode="decimal"
-                  placeholder="Enter reconnect voltage"
-                  title="Allowed RECONNECT range: 23.00–25.00 V"
-                />
-                <small style="font-size:10px;color:var(--muted);">Range: 23.00–25.00 V</small>
-              </div>
-
-              <div class="config-field">
-                <label for="configDtd">DTD (V)</label>
-                <input
-                  id="configDtd"
-                  type="number"
-                  value="27.00"
-                  min="0.00"
-                  max="30.00"
-                  step="0.01"
-                  inputmode="decimal"
-                  placeholder="Enter DTD voltage"
-                  title="Allowed DTD range: 0.00–30.00 V"
-                />
-                <small style="font-size:10px;color:var(--muted);">Range: 0.00–30.00 V</small>
-              </div>
-
-              <div class="config-field">
-                <label for="configLoadMode">LOAD MODE</label>
-                <select id="configLoadMode">
-                  <option value="0">Software / Auto</option>
-                  <option value="1">Remote (Modbus) control</option>
-                </select>
-              </div>
-
-              <div class="switch-row" id="loadControlRow">
-                <span class="switch-label">LOAD CONTROL</span>
-
-                <div style="display: flex; align-items: center; gap: 8px">
-                  <label class="switch" title="Load control ON/OFF">
-                    <input id="configLoadControl" type="checkbox" />
-                    <span class="slider"></span>
-                  </label>
-
-                  <span class="load-state" id="loadControlState">OFF</span>
-                </div>
-              </div>
-
-              <button
-                id="configUpdateBtn"
-                class="config-update-btn"
-                type="button"
-                disabled
-              >
+</div>
+</section>
+</main>
+<aside class="settings-panel" id="settingsPanel">
+<div class="settings-head">
+<h2>Settings</h2>
+<button class="close-settings" onclick="toggleSettings()">×</button>
+</div>
+<span class="setting-title">Date filter</span>
+<div class="date-options">
+<label class="date-option active"><input checked="" name="dateFilter" type="radio" value="all"/> All
+              Data</label>
+<label class="date-option"><input name="dateFilter" type="radio" value="today"/>
+              Today</label>
+<label class="date-option"><input name="dateFilter" type="radio" value="week"/> This
+              week</label>
+<label class="date-option"><input name="dateFilter" type="radio" value="month"/>
+              Month</label>
+<label class="date-option"><input name="dateFilter" type="radio" value="year"/> Year</label>
+<label class="date-option"><input name="dateFilter" type="radio" value="custom"/> Custom
+              filter</label>
+</div>
+<div class="custom-date" id="customDate">
+<div><label>From</label><input id="dateFrom" type="date"/></div>
+<div><label>To</label><input id="dateTo" type="date"/></div>
+</div>
+<section class="config-section">
+<h3>Configuration</h3>
+<div class="config-grid">
+<div class="config-field">
+<label for="configLvd">LVD (V)</label>
+<input id="configLvd" inputmode="decimal" max="23.00" min="21.00" placeholder="Enter LVD voltage" step="0.01" title="Allowed LVD range: 21.00–23.00 V" type="number" value="22.60"/>
+<small style="font-size:10px;color:var(--muted);">Range: 21.00–23.00 V</small>
+</div>
+<div class="config-field">
+<label for="configReconnect">RECONNECT (V)</label>
+<input id="configReconnect" inputmode="decimal" max="25.00" min="23.00" placeholder="Enter reconnect voltage" step="0.01" title="Allowed RECONNECT range: 23.00–25.00 V" type="number" value="24.00"/>
+<small style="font-size:10px;color:var(--muted);">Range: 23.00–25.00 V</small>
+</div>
+<div class="config-field">
+<label for="configDtd">DTD (V)</label>
+<input id="configDtd" inputmode="decimal" max="30.00" min="0.00" placeholder="Enter DTD voltage" step="0.01" title="Allowed DTD range: 0.00–30.00 V" type="number" value="27.00"/>
+<small style="font-size:10px;color:var(--muted);">Range: 0.00–30.00 V</small>
+</div>
+<div class="config-field">
+<label for="configLoadMode">LOAD MODE</label>
+<select id="configLoadMode">
+<option value="0">Software / Auto</option>
+<option value="1">Remote (Modbus) control</option>
+</select>
+</div>
+<div class="switch-row" id="loadControlRow">
+<span class="switch-label">LOAD CONTROL</span>
+<div style="display: flex; align-items: center; gap: 8px">
+<label class="switch" title="Load control ON/OFF">
+<input id="configLoadControl" type="checkbox"/>
+<span class="slider"></span>
+</label>
+<span class="load-state" id="loadControlState">OFF</span>
+</div>
+</div>
+<button class="config-update-btn" disabled="" id="configUpdateBtn" type="button">
                 UPDATE
               </button>
-
-              <div id="lastUpdatedConfig" style="
+<div id="lastUpdatedConfig" style="
                 margin-top:12px;
                 padding:10px;
                 border:1px solid var(--line);
                 border-radius:9px;
                 background:var(--surface-soft);
               ">
-                <div style="font-size:11px;font-weight:700;margin-bottom:7px;">
+<div style="font-size:11px;font-weight:700;margin-bottom:7px;">
                   Last Updated Configuration
                 </div>
-                <div style="font-size:11px;color:var(--muted);line-height:1.7;">
-                  <div>LVD: <strong id="lastUpdatedLvd">—</strong></div>
-                  <div>RECONNECT: <strong id="lastUpdatedReconnect">—</strong></div>
-                  <div>DTD: <strong id="lastUpdatedDtd">—</strong></div>
-                  <div>LOAD MODE: <strong id="lastUpdatedLoadMode">—</strong></div>
-                  <div>LOAD CONTROL: <strong id="lastUpdatedLoadControl">—</strong></div>
-                  <div>Updated: <strong id="lastUpdatedTime">—</strong></div>
-                </div>
-              </div>
+<div style="font-size:11px;color:var(--muted);line-height:1.7;">
+<div>LVD: <strong id="lastUpdatedLvd">—</strong></div>
+<div>RECONNECT: <strong id="lastUpdatedReconnect">—</strong></div>
+<div>DTD: <strong id="lastUpdatedDtd">—</strong></div>
+<div>LOAD MODE: <strong id="lastUpdatedLoadMode">—</strong></div>
+<div>LOAD CONTROL: <strong id="lastUpdatedLoadControl">—</strong></div>
+<div>Updated: <strong id="lastUpdatedTime">—</strong></div>
+</div>
+</div>
+<div class="config-message" id="configMessage"></div>
+</div>
+</section>
+</aside>
+</div>
+<footer class="page-footer">
+<span>© 2026 Powered by</span>
+<a href="https://www.inglo.in/" rel="noopener noreferrer" target="_blank" title="Visit INGLO website">
+<img alt="INGLO" src="inglo-logo (2).png"/>
+</a>
+</footer>
+</div>
 
-              <div id="configMessage" class="config-message"></div>
-            </div>
-          </section>
-        </aside>
-      </div>
 
-      <footer class="page-footer">
-        <span>&copy; 2026 Powered by</span>
-        <a
-          href="https://www.inglo.in/"
-          target="_blank"
-          rel="noopener noreferrer"
-          title="Visit INGLO website"
-        >
-          <img src="inglo-logo (2).png" alt="INGLO" />
-        </a>
-      </footer>
-    </div>
-
-    <script>
-      const DEFAULT_API = "http://mppt-backend.getvoroa.com/api/telemetry";
+<script>
+      const DEFAULT_API = "https://mppt-backend.getvoroa.com/api/telemetry";
+      const CONFIGURATION_API =
+  DEFAULT_API.replace(/\/telemetry\/?$/, "/configuration");
       let selected = null;
       let apiRecords = [];
       let mqttRecords = JSON.parse(
@@ -2699,12 +2945,10 @@ function saveMQTTRecords() {
         const btn = $("configUpdateBtn");
         if (!btn) return;
 
-        const matched = getCurrentMatchedRecord();
-        btn.disabled = !matched;
-
-        if (!matched) {
-          setConfigMessage("");
-        }
+        // Configuration can be sent for a manually entered IMEI; a telemetry
+        // record does not have to exist in the dashboard table.
+        btn.disabled = !$("imeiInput").value.trim();
+        if (btn.disabled) setConfigMessage("Enter an IMEI before updating.");
       }
 
       function populateConfigFromRecord(record) {
@@ -2871,115 +3115,86 @@ function saveMQTTRecords() {
         return { lvd, reconnect, dtd, loadMode, loadControl };
       }
 
-      function publishConfigurationUpdate(imei, config) {
-        if (!mqttClient || !mqttConnected) {
-          setConfigMessage(
-            "MQTT is not connected. Configuration was not published.",
-            "err",
-          );
-          return false;
-        }
+     
+async function publishConfigurationUpdate(imei, config) {
+  const payload = {
+    imei: String(imei).trim(),
+    lvd: Number(config.lvd),
+    reconnect: Number(config.reconnect),
+    dtd: Number(config.dtd),
+    load_mode: Number(config.loadMode),
+    load_control: Number(config.loadControl),
+  };
 
-        const payload = {
-          imei: String(imei),
-          lvd: Number(config.lvd),
-          reconnect: Number(config.reconnect),
-          dtd: Number(config.dtd),
-          load_mode: Number(config.loadMode),
-          load_control: Number(config.loadControl),
-        };
+  try {
+    const response = await fetch(CONFIGURATION_API, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(payload),
+    });
 
-        try {
-          mqttClient.publish(
-            MQTT_CONFIG_PUBLISH_TOPIC,
-            JSON.stringify(payload),
-            { qos: 0, retain: false },
-            (error) => {
-              if (error) {
-                console.error("MQTT Configuration Publish Error:", error);
-                setConfigMessage(
-                  "Configuration publish failed.",
-                  "err",
-                );
-              } else {
-                console.log(
-                  "Configuration published to:",
-                  MQTT_CONFIG_PUBLISH_TOPIC,
-                  payload,
-                );
-                setConfigMessage(
-                  `Configuration published to ${MQTT_CONFIG_PUBLISH_TOPIC}.`,
-                  "ok",
-                );
-              }
-            },
-          );
-          return true;
-        } catch (error) {
-          console.error("MQTT Configuration Publish Exception:", error);
-          setConfigMessage("Configuration publish failed.", "err");
-          return false;
-        }
-      }
+    let result = {};
+
+    try {
+      result = await response.json();
+    } catch {
+      // Handle responses that do not contain JSON.
+    }
+
+    if (!response.ok) {
+      throw new Error(
+        result.detail || `Request failed with status ${response.status}`
+      );
+    }
+
+    console.log("Configuration API response:", result);
+
+    setConfigMessage(
+      `Configuration published to ${result.topic || "MQTT broker"}. Device application is not confirmed.`,
+      "ok"
+    );
+
+    return true;
+  } catch (error) {
+    console.error("Configuration API error:", error);
+
+    setConfigMessage(
+      error.message || "Could not send configuration to FastAPI.",
+      "err"
+    );
+
+    return false;
+  }
+}
 
       async function applyConfigurationFilter() {
-        const matched = getCurrentMatchedRecord();
-
-        if (!matched) {
+        const imei = $("imeiInput").value.trim();
+        if (!imei) {
+          setConfigMessage("Enter an IMEI before updating.", "err");
           updateConfigButtonState();
           return;
         }
 
         const config = getConfigurationFilter();
-
         if (!config) {
-          // getConfigurationFilter() already provides the specific
-          // validation message for values outside the allowed limits.
           if (!$("configMessage").textContent) {
-            setConfigMessage(
-              "Enter valid LVD, RECONNECT and DTD values.",
-              "err",
-            );
+            setConfigMessage("Enter valid LVD, RECONNECT and DTD values.", "err");
           }
           return;
         }
 
-        // Publish the requested configuration to the MPPT command topic.
-        // The publish must succeed at the MQTT client level before the
-        // dashboard records the values as the last updated configuration.
-        if (!publishConfigurationUpdate(matched.imei, config)) {
+        // Send configuration to FastAPI, which publishes it to MQTT.
+        if (!(await publishConfigurationUpdate(imei, config))) {
           return;
         }
 
-        // Save and immediately display the values entered by the user.
-        // Values are stored per IMEI so reopening/selecting the same device
-        // shows its latest dashboard configuration.
-        saveLastUpdatedConfig(matched.imei, config);
-        displayLastUpdatedConfig(matched.imei);
-
-        configFilter = config;
-
-        const filtered = getAllRecords().filter(
-          (r) =>
-            String(r.imei) === String(matched.imei) &&
-            Number.parseFloat(r.lvdRaw) === config.lvd &&
-            Number.parseFloat(r.reconnectRaw) === config.reconnect &&
-            Number.parseFloat(r.dtdRaw) === config.dtd &&
-            r.loadMode === (config.loadMode === 1 ? "REMOTE" : "AUTO") &&
-            (r.loadCommand === "ON" ? 1 : 0) === config.loadControl,
-        );
-
-        currentPage = 1;
-        render(filtered, []);
-
-        if (filtered.length) {
-          setConfigMessage(
-            `${filtered.length} matching record(s) found.`,
-            "ok",
-          );
-        } else {
-          setConfigMessage("No records match this configuration.", "err");
-        }
+        // Save/display the configuration locally for this IMEI. This is only
+        // a dashboard record; it does not claim that the MPPT device applied it.
+        saveLastUpdatedConfig(imei, config);
+        displayLastUpdatedConfig(imei);
+        
       }
 
       function clearConfigurationFilter() {
@@ -3966,7 +4181,6 @@ const rows = applyDisplayFilters(allRecords);
       // MYSQL DASHBOARD DATA LAYER
       // The dashboard now treats MySQL/FastAPI as the authoritative
       // source for table data. MQTT is NOT merged into the table.
-
       const MYSQL_PAGE_SIZE = 10;
       let mysqlPage = 1;
       let mysqlTotal = 0;
@@ -4638,47 +4852,35 @@ const rows = applyDisplayFilters(allRecords);
         });
 
       if ($("dateFrom")) {
-        $("dateFrom").addEventListener(
-          "change",
-          (event) => {
-            customFrom = event.target.value;
-            currentDateFilter = "custom";
-            loadMySQLPage(1);
-          },
-        );
+        $("dateFrom").addEventListener("change", (event) => {
+          customFrom = event.target.value;
+          currentDateFilter = "custom";
+          // Do not reload until Apply Filter is clicked.
+        });
       }
 
       if ($("dateTo")) {
-        $("dateTo").addEventListener(
-          "change",
-          (event) => {
-            customTo = event.target.value;
-            currentDateFilter = "custom";
-            loadMySQLPage(1);
-          },
-        );
+        $("dateTo").addEventListener("change", (event) => {
+          customTo = event.target.value;
+          currentDateFilter = "custom";
+          // Do not reload until Apply Filter is clicked.
+        });
       }
 
       if ($("dateFromTop")) {
-        $("dateFromTop").addEventListener(
-          "change",
-          (event) => {
-            customFrom = event.target.value;
-            currentDateFilter = "custom";
-            loadMySQLPage(1);
-          },
-        );
+        $("dateFromTop").addEventListener("change", (event) => {
+          customFrom = event.target.value;
+          currentDateFilter = "custom";
+          // Wait for Apply Filter before refreshing the table.
+        });
       }
 
       if ($("dateToTop")) {
-        $("dateToTop").addEventListener(
-          "change",
-          (event) => {
-            customTo = event.target.value;
-            currentDateFilter = "custom";
-            loadMySQLPage(1);
-          },
-        );
+        $("dateToTop").addEventListener("change", (event) => {
+          customTo = event.target.value;
+          currentDateFilter = "custom";
+          // Wait for Apply Filter before refreshing the table.
+        });
       }
 
       // IMEI changes now query MySQL instead of filtering only
@@ -4695,9 +4897,7 @@ const rows = applyDisplayFilters(allRecords);
         }
       };
 
-      // ------------------------------------------------------------
       // Auto refresh
-      // ------------------------------------------------------------
       // Fetch the current MySQL page every 5 seconds.
       // This updates the dashboard without downloading the whole table.
       if (window.mpptMysqlRefreshTimer) {
@@ -4713,23 +4913,15 @@ const rows = applyDisplayFilters(allRecords);
         }
       }, 30000);
 
-      // SQL is now the dashboard data source.
-      // Do not open the old public MQTT browser connection.
-      mqttConnected = false;
+      // Dashboard telemetry comes from FastAPI/MySQL only.
+// Do not start a browser MQTT subscription.
+mqttConnected = false;
 
-      // Initial SQL load.
-      loadMySQLPage(1);
-      // Start the HiveMQ WebSocket connection when the dashboard loads.
-      if (typeof mqtt !== "undefined") {
-        connectMQTT(); // Start the HiveMQ WebSocket connection
-      } else {
-        console.error("MQTT.js library did not load; check internet/CDN access.");
-      }
+// Load telemetry from the database through FastAPI.
+loadMySQLPage(1);
 
-    </script>
-  
-<script>
-/* FIX: EXPORT ALL FILTERED MYSQL RECORDS
+    </script><script>
+/*FIX: EXPORT ALL FILTERED MYSQL RECORDS
    The table is paginated (10 rows/page), so getAllRecords()
    only contains the current page. Export must query FastAPI
    repeatedly and collect ALL records matching the active
@@ -5050,12 +5242,19 @@ window.exportExcel = async function () {
     }
   }
 };
-</script>
-
-</body>
-
-
-<script>
+</script><script>
+document.addEventListener("DOMContentLoaded", function () {
+  const imeiInput = document.getElementById("imeiInput");
+  if (imeiInput) {
+    imeiInput.addEventListener("keydown", function (event) {
+      if (event.key === "Enter") {
+        event.preventDefault();
+        applyTopFilter();
+      }
+    });
+  }
+});
+</script><script>
 /* Graphite Professional UI data presentation. Reads existing API records only. */
 (function () {
   function setMetric(id, value, unit) {
@@ -5083,10 +5282,22 @@ window.exportExcel = async function () {
       const gy = top + (bottom-top)*k/3;
       out += `<line x1="${left}" y1="${gy}" x2="${right}" y2="${gy}" class="chart-gridline"/>`;
     }
+    const isLight = document.documentElement.getAttribute("data-theme") === "light";
+    const gradId = svgId + "_grad";
+    const gradColor = svgId === "temperatureChart" ? "#f59e0b" : "#2563eb";
+    if (isLight) {
+      out += `<defs><linearGradient id="${gradId}" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="${gradColor}" stop-opacity="0.14"/><stop offset="100%" stop-color="${gradColor}" stop-opacity="0.01"/></linearGradient></defs>`;
+    }
     series.forEach((s,si) => {
-      const points = s.values.map((v,i)=>`${x(i)},${y(v)}`).join(' ');
+      const validPts = s.values.map((v,i)=> Number.isFinite(v) ? [x(i), y(v)] : null).filter(Boolean);
+      const points = validPts.map(p => `${p[0]},${p[1]}`).join(' ');
+      if (isLight && si === 0 && validPts.length > 1) {
+        const firstX = validPts[0][0], lastX = validPts[validPts.length - 1][0];
+        const areaPoints = `${firstX},${bottom} ${points} ${lastX},${bottom}`;
+        out += `<polygon points="${areaPoints}" fill="url(#${gradId})"/>`;
+      }
       out += `<polyline points="${points}" class="${si===0?'chart-line-a':'chart-line-b'}"/>`;
-      s.values.forEach((v,i)=>{ if (Number.isFinite(v)) out += `<circle cx="${x(i)}" cy="${y(v)}" r="2.2" class="${si===0?'chart-point-a':'chart-point-b'}"/>`; });
+      s.values.forEach((v,i)=>{ if (Number.isFinite(v)) out += `<circle cx="${x(i)}" cy="${y(v)}" r="2.4" class="${si===0?'chart-point-a':'chart-point-b'}"/>`; });
     });
     const ticks = labels.length ? [0, Math.floor((labels.length-1)/2), labels.length-1] : [];
     ticks.forEach(i => { if (labels[i]) out += `<text x="${x(i)}" y="110" text-anchor="middle" class="chart-label">${labels[i]}</text>`; });
@@ -5134,6 +5345,5 @@ window.exportExcel = async function () {
     window.setInterval(update, 3000);
   });
 })();
-</script>
-
+</script></body>
 </html>
