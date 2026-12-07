@@ -2675,7 +2675,7 @@ header {
 <div class="error" id="filterMessage" style="display:none;"></div>
 <section class="panel combined-panel" id="recordsPanel" style="display:none;">
 <div class="panel-head">
-<h2>Recent Telemetry</h2>
+<h2>MPPT Records &amp; Details</h2>
 <span class="badge" id="recordCount">0 records</span>
 </div>
 <div id="tableError"></div>
@@ -4652,7 +4652,7 @@ const rows = applyDisplayFilters(allRecords);
           render(apiRecords, []);
 
           $("status").textContent =
-            `MYSQL LIVE • ${mysqlTotal} matching records`;
+            `LIVE • ${mysqlTotal} records`;
 
           $("dot").className = "dot live";
 
@@ -4696,8 +4696,7 @@ const rows = applyDisplayFilters(allRecords);
             <div class="error">
               <b>Could not load MySQL data.</b><br>
               ${escapeHtml(error.message)}<br><br>
-              Check that FastAPI is running on
-              <b>127.0.0.1:8000</b> and that MySQL is connected.
+              Check that the FastAPI backend is running and that the MySQL database is connected.
             </div>
           `;
         } finally {
