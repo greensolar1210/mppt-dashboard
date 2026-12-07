@@ -1657,7 +1657,7 @@
   --table-row-a:#111b26; --table-row-b:#0d1620; --hover:#202c38;
   --selected:#283442; --accent-ink:#171006; --code-bg:#0b131c; --code-text:#c8d6e2;
 }
-html, body { min-height:100%; }
+
 body {
   background: radial-gradient(ellipse at 50% -20%, #253242 0%, #111a25 38%, #080d15 78%);
   color:var(--text); font-family:Inter,"Segoe UI",Arial,sans-serif;
@@ -2658,7 +2658,8 @@ html, body {
     min-height: 0;
 }
 .wrap {
-    min-height: 0;
+    min-height: 0 !important;
+    padding-bottom: 0 !important;
 }
 </style>
 <script src="https://cdn.jsdelivr.net/npm/exceljs/dist/exceljs.min.js"></script>
