@@ -2638,6 +2638,28 @@ table thead th {
     text-transform: uppercase;
     border-bottom: 1px solid var(--line) !important;
 }
+/* Reduce unnecessary space around footer */
+.page-footer {
+    margin-top: 8px !important;
+    margin-bottom: 0 !important;
+    padding: 8px 12px !important;
+    min-height: unset !important;
+    height: auto !important;
+}
+
+/* Remove extra bottom space from main content */
+.main-content {
+    padding-bottom: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+/* Prevent unnecessary minimum page height */
+html, body {
+    min-height: 0;
+}
+.wrap {
+    min-height: 0;
+}
 </style>
 <script src="https://cdn.jsdelivr.net/npm/exceljs/dist/exceljs.min.js"></script>
 <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
