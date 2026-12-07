@@ -1122,10 +1122,8 @@
 
     
 
-      /* ==========================================================
-         INGLO MPPT – selected interaction polish
-         Visual-only CSS: existing HTML IDs, handlers and logic stay intact.
-         ========================================================== */
+      /* INGLO MPPT – selected interaction polish
+         Visual-only CSS: existing HTML IDs, handlers and logic stay intact. */
       .settings-btn,
       .theme-btn,
       .dashboard-toolbar .apply-btn,
@@ -1642,11 +1640,8 @@
         }
       }
 
-    
-/* =========================================================
-   GRAPHITE PROFESSIONAL — visual layer only
-   Existing data, handlers, API routes and controls are retained.
-   ========================================================= */
+ /* GRAPHITE PROFESSIONAL — visual layer only
+   Existing data, handlers, API routes and controls are retained.*/
 :root {
   --bg:#080d15; --panel:#111923; --panel2:#1b2632; --line:#293542;
   --text:#f2f5f8; --muted:#9aa8b6; --accent:#f59e0b; --blue:#60a5fa;
@@ -1817,10 +1812,8 @@ header {
 
 
 
-/* =========================================================
-   RESPONSIVE VIEWPORT FIX — layout sizing only
-   Keeps all existing HTML, API calls, controls and handlers.
-   ========================================================= */
+/* RESPONSIVE VIEWPORT FIX — layout sizing only
+   Keeps all existing HTML, API calls, controls and handlers. */
 html {
   width: 100%;
   min-width: 320px;
@@ -2278,334 +2271,6 @@ header {
   display: block;
 }
 
-    
-/* =========================================================
-   REFINED LIGHT MODE (Clean Crisp Neutrals + Restrained Emerald & Slate)
-   Dark mode remains 100% untouched.
-   ========================================================= */
-:root[data-theme="light"] {
-  --bg: #f8fafc;
-  --panel: #ffffff;
-  --panel2: #f1f5f9;
-  --line: #e2e8f0;
-  --text: #0f172a;
-  --muted: #64748b;
-  --accent: #059669;
-  --blue: #2563eb;
-  --warn: #d97706;
-  --danger: #e11d48;
-  --good: #10b981;
-  --surface-soft: #f8fafc;
-  --surface-raised: #f1f5f9;
-  --table-head: #f1f5f9;
-  --table-row-a: #ffffff;
-  --table-row-b: #f8fafc;
-  --hover: #f1f5f9;
-  --selected: #ecfdf5;
-  --accent-ink: #ffffff;
-  --code-bg: #f1f5f9;
-  --code-text: #1e293b;
-}
-
-:root[data-theme="light"] body {
-  background:
-    radial-gradient(circle at 12% 0%, rgba(14, 165, 233, 0.045), transparent 36%),
-    radial-gradient(circle at 88% 4%, rgba(16, 185, 129, 0.04), transparent 36%),
-    #f4f7fa;
-  color: var(--text);
-}
-
-:root[data-theme="light"] header {
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
-}
-
-:root[data-theme="light"] .brand-title {
-  color: #0f172a;
-}
-
-:root[data-theme="light"] .sub {
-  color: #64748b;
-}
-
-:root[data-theme="light"] .status {
-  background: #f8fafc;
-  border: 1px solid #e2e8f0;
-  color: #334155;
-}
-
-:root[data-theme="light"] .theme-btn,
-:root[data-theme="light"] .settings-btn {
-  background: #f8fafc;
-  border: 1px solid #cbd5e1;
-  color: #334155;
-}
-
-:root[data-theme="light"] .theme-btn:hover,
-:root[data-theme="light"] .settings-btn:hover {
-  background: #f1f5f9;
-  border-color: #059669;
-  color: #059669;
-  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.06);
-}
-
-:root[data-theme="light"] .dashboard-toolbar {
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.03);
-}
-
-:root[data-theme="light"] .dashboard-toolbar .filter-field label {
-  color: #334155;
-  font-weight: 600;
-}
-
-:root[data-theme="light"] .dashboard-toolbar input {
-  background: #ffffff;
-  color: #0f172a;
-  border: 1px solid #cbd5e1;
-}
-
-:root[data-theme="light"] .dashboard-toolbar input:hover,
-:root[data-theme="light"] .dashboard-toolbar input:focus {
-  border-color: #059669;
-  box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.10);
-}
-
-:root[data-theme="light"] .dashboard-toolbar .apply-btn {
-  background: #059669;
-  color: #ffffff;
-  box-shadow: 0 2px 8px rgba(5, 150, 105, 0.20);
-}
-
-:root[data-theme="light"] .dashboard-toolbar .apply-btn:hover:not(:disabled) {
-  background: #047857;
-  box-shadow: 0 4px 12px rgba(5, 150, 105, 0.25);
-}
-
-:root[data-theme="light"] .dashboard-toolbar .secondary {
-  background: #f8fafc;
-  color: #334155;
-  border: 1px solid #cbd5e1;
-}
-
-:root[data-theme="light"] .dashboard-toolbar .secondary:hover:not(:disabled),
-:root[data-theme="light"] .dashboard-toolbar .export-btn:hover:not(:disabled) {
-  background: #f1f5f9;
-  border-color: #94a3b8;
-  color: #0f172a;
-}
-
-/* Metric Cards - Crisp white surfaces with subtle semantic icon accents */
-:root[data-theme="light"] .metric-card {
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.035);
-}
-
-:root[data-theme="light"] .metric-card:nth-child(1) .metric-icon {
-  background: #fef3c7;
-  color: #d97706;
-}
-:root[data-theme="light"] .metric-card:nth-child(2) .metric-icon {
-  background: #e0f2fe;
-  color: #0284c7;
-}
-:root[data-theme="light"] .metric-card:nth-child(3) .metric-icon {
-  background: #d1fae5;
-  color: #059669;
-}
-:root[data-theme="light"] .metric-card:nth-child(4) .metric-icon {
-  background: #fee2e2;
-  color: #dc2626;
-}
-:root[data-theme="light"] .metric-card:nth-child(5) .metric-icon {
-  background: #ede9fe;
-  color: #6d28d9;
-}
-:root[data-theme="light"] .metric-card:nth-child(6) .metric-icon {
-  background: #f1f5f9;
-  color: #334155;
-}
-
-:root[data-theme="light"] .metric-label {
-  color: #64748b;
-  font-weight: 600;
-}
-
-:root[data-theme="light"] .metric-value {
-  color: #0f172a;
-}
-
-:root[data-theme="light"] .metric-value small {
-  color: #475569;
-}
-
-:root[data-theme="light"] .metric-sub {
-  color: #94a3b8;
-}
-
-/* Trend Panels & SVG Charts in Light Mode */
-:root[data-theme="light"] .trend-panel {
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.035);
-}
-
-:root[data-theme="light"] .trend-title {
-  color: #0f172a;
-}
-
-:root[data-theme="light"] .trend-legend {
-  color: #64748b;
-}
-
-:root[data-theme="light"] .chart-gridline {
-  stroke: #e2e8f0;
-}
-
-:root[data-theme="light"] .chart-label {
-  fill: #64748b;
-}
-
-/* Voltage Trends: Crisp Blue (PV) & Emerald Accent (Battery) */
-:root[data-theme="light"] #voltageChart .chart-line-a {
-  stroke: #2563eb;
-}
-:root[data-theme="light"] #voltageChart .chart-point-a {
-  fill: #2563eb;
-}
-:root[data-theme="light"] #voltageChart .chart-line-b {
-  stroke: #059669;
-}
-:root[data-theme="light"] #voltageChart .chart-point-b {
-  fill: #059669;
-}
-
-/* Temperature Trend: Warm Amber-Orange */
-:root[data-theme="light"] #temperatureChart .chart-line-a {
-  stroke: #f59e0b;
-}
-:root[data-theme="light"] #temperatureChart .chart-point-a {
-  fill: #f59e0b;
-}
-
-/* Recent Telemetry Table & Settings Drawer in Light Mode */
-:root[data-theme="light"] .combined-panel,
-:root[data-theme="light"] .settings-panel {
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
-}
-
-:root[data-theme="light"] .combined-panel .panel-head,
-:root[data-theme="light"] .settings-head,
-:root[data-theme="light"] .config-section {
-  border-color: #e2e8f0;
-}
-
-:root[data-theme="light"] .combined-panel .panel-head h2 {
-  color: #0f172a;
-}
-
-:root[data-theme="light"] .combined-panel .badge {
-  color: #64748b;
-}
-
-:root[data-theme="light"] .combined-panel th {
-  background: #f8fafc;
-  color: #475569;
-  border-color: #e2e8f0;
-}
-
-:root[data-theme="light"] .combined-panel td {
-  border-bottom-color: #f1f5f9;
-  color: #1e293b;
-}
-
-:root[data-theme="light"] .combined-panel tbody tr:nth-child(odd) td {
-  background: #ffffff;
-}
-
-:root[data-theme="light"] .combined-panel tbody tr:nth-child(even) td {
-  background: #f8fafc;
-}
-
-:root[data-theme="light"] .combined-panel tbody tr:hover td {
-  background: #f1f5f9;
-}
-
-:root[data-theme="light"] .selected td {
-  background: #ecfdf5 !important;
-  box-shadow:
-    inset 0 1px 0 rgba(5, 150, 105, 0.25),
-    inset 0 -1px 0 rgba(5, 150, 105, 0.25);
-}
-
-:root[data-theme="light"] .table-pagination {
-  background: #f8fafc;
-  border-top-color: #e2e8f0;
-}
-
-:root[data-theme="light"] .table-pagination button {
-  background: #ffffff;
-  border-color: #cbd5e1;
-  color: #334155;
-}
-
-:root[data-theme="light"] .table-pagination button:hover:not(:disabled) {
-  border-color: #059669;
-  color: #059669;
-}
-
-:root[data-theme="light"] .table-pagination button.active {
-  background: #059669;
-  border-color: #059669;
-  color: #ffffff;
-}
-
-:root[data-theme="light"] .date-option {
-  background: #f8fafc;
-  border-color: #e2e8f0;
-  color: #475569;
-}
-
-:root[data-theme="light"] .date-option.active {
-  background: #ecfdf5;
-  border-color: #059669;
-  color: #064e3b;
-}
-
-:root[data-theme="light"] .config-field input,
-:root[data-theme="light"] .config-field select,
-:root[data-theme="light"] #lastUpdatedConfig {
-  background: #f8fafc !important;
-  border-color: #cbd5e1 !important;
-  color: #0f172a !important;
-}
-
-:root[data-theme="light"] .config-update-btn {
-  background: #059669;
-  color: #ffffff;
-}
-
-:root[data-theme="light"] .config-update-btn:hover:not(:disabled) {
-  background: #047857;
-}
-
-:root[data-theme="light"] .page-footer {
-  border-top-color: #e2e8f0;
-  color: #64748b;
-}
-
-.legend-pv { background: #f59e0b; }
-.legend-bat { background: #9aa9b7; }
-.legend-temp { background: #f59e0b; }
-:root[data-theme="light"] .legend-pv { background: #2563eb; }
-:root[data-theme="light"] .legend-bat { background: #059669; }
-:root[data-theme="light"] .legend-temp { background: #f59e0b; }
-
     </style>
     <script src="https://cdn.jsdelivr.net/npm/exceljs/dist/exceljs.min.js"></script>
     <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
@@ -2650,7 +2315,7 @@ header {
             <input
               id="apiUrl"
               type="hidden"
-              value="http://127.0.0.1:8000/api/telemetry"
+              value="https://mppt-backend.getvoroa.com/api/telemetry"
             />
             <div class="filter-field">
               <label for="dateFromTop">From Date</label
@@ -2690,11 +2355,11 @@ header {
             </div>
             <div class="trend-grid">
               <section class="trend-panel">
-                <div class="trend-head"><span class="trend-title">Voltage Trends</span><div class="trend-legend"><span><i class="legend-dot legend-pv"></i>PV Voltage</span><span><i class="legend-dot legend-bat"></i>Battery Voltage</span></div></div>
+                <div class="trend-head"><span class="trend-title">Voltage Trends</span><div class="trend-legend"><span><i class="legend-dot" style="background:#f59e0b"></i>PV Voltage</span><span><i class="legend-dot" style="background:#9aa9b7"></i>Battery Voltage</span></div></div>
                 <svg class="trend-svg" id="voltageChart" viewBox="0 0 620 120" role="img" aria-label="PV and battery voltage trend chart"></svg>
               </section>
               <section class="trend-panel">
-                <div class="trend-head"><span class="trend-title">Temperature Trend</span><div class="trend-legend"><span><i class="legend-dot legend-temp"></i>Temperature</span></div></div>
+                <div class="trend-head"><span class="trend-title">Temperature Trend</span><div class="trend-legend"><span><i class="legend-dot" style="background:#f59e0b"></i>Temperature</span></div></div>
                 <svg class="trend-svg" id="temperatureChart" viewBox="0 0 440 120" role="img" aria-label="Temperature trend chart"></svg>
               </section>
             </div>
@@ -2703,7 +2368,7 @@ header {
           <div id="filterMessage" class="error" style="display:none;"></div>
           <section class="panel combined-panel" id="recordsPanel" style="display:none;">
             <div class="panel-head">
-              <h2>Recent Telemetry</h2>
+              <h2>MPPT Records &amp; Details</h2>
               <span class="badge" id="recordCount">0 records</span>
             </div>
             <div id="tableError"></div>
@@ -2903,7 +2568,7 @@ header {
     </div>
 
     <script>
-      const DEFAULT_API = "http://127.0.0.1:8000/api/telemetry";
+      const DEFAULT_API = "http://https://mppt-backend.getvoroa.com/api/telemetry";
       let selected = null;
       let apiRecords = [];
       let mqttRecords = JSON.parse(
@@ -3836,9 +3501,6 @@ saveMQTTRecords();
             light ? "Switch to dark theme" : "Switch to light theme",
           );
         }
-        if (typeof render === "function" && typeof currentPageRecords !== "undefined") {
-          render(currentPageRecords, []);
-        }
       }
 
       function toggleTheme() {
@@ -4301,12 +3963,9 @@ const rows = applyDisplayFilters(allRecords);
         displayLastUpdatedConfig("");
       }
 
-      // ============================================================
       // MYSQL DASHBOARD DATA LAYER
-      // ============================================================
       // The dashboard now treats MySQL/FastAPI as the authoritative
       // source for table data. MQTT is NOT merged into the table.
-      // ============================================================
 
       const MYSQL_PAGE_SIZE = 10;
       let mysqlPage = 1;
@@ -5070,13 +4729,11 @@ const rows = applyDisplayFilters(allRecords);
     </script>
   
 <script>
-/* ============================================================
-   FIX: EXPORT ALL FILTERED MYSQL RECORDS
+/* FIX: EXPORT ALL FILTERED MYSQL RECORDS
    The table is paginated (10 rows/page), so getAllRecords()
    only contains the current page. Export must query FastAPI
    repeatedly and collect ALL records matching the active
-   IMEI/date filters.
-   ============================================================ */
+   IMEI/date filters.*/
 window.exportExcel = async function () {
   const EXPORT_PAGE_SIZE = 100;
   const base = (DEFAULT_API || "").trim();
@@ -5426,22 +5083,10 @@ window.exportExcel = async function () {
       const gy = top + (bottom-top)*k/3;
       out += `<line x1="${left}" y1="${gy}" x2="${right}" y2="${gy}" class="chart-gridline"/>`;
     }
-    const isLight = document.documentElement.getAttribute("data-theme") === "light";
-    const gradId = svgId + "_grad";
-    const gradColor = svgId === "temperatureChart" ? "#f59e0b" : "#2563eb";
-    if (isLight) {
-      out += `<defs><linearGradient id="${gradId}" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="${gradColor}" stop-opacity="0.14"/><stop offset="100%" stop-color="${gradColor}" stop-opacity="0.01"/></linearGradient></defs>`;
-    }
     series.forEach((s,si) => {
-      const validPts = s.values.map((v,i)=> Number.isFinite(v) ? [x(i), y(v)] : null).filter(Boolean);
-      const points = validPts.map(p => `${p[0]},${p[1]}`).join(' ');
-      if (isLight && si === 0 && validPts.length > 1) {
-        const firstX = validPts[0][0], lastX = validPts[validPts.length - 1][0];
-        const areaPoints = `${firstX},${bottom} ${points} ${lastX},${bottom}`;
-        out += `<polygon points="${areaPoints}" fill="url(#${gradId})"/>`;
-      }
+      const points = s.values.map((v,i)=>`${x(i)},${y(v)}`).join(' ');
       out += `<polyline points="${points}" class="${si===0?'chart-line-a':'chart-line-b'}"/>`;
-      s.values.forEach((v,i)=>{ if (Number.isFinite(v)) out += `<circle cx="${x(i)}" cy="${y(v)}" r="2.4" class="${si===0?'chart-point-a':'chart-point-b'}"/>`; });
+      s.values.forEach((v,i)=>{ if (Number.isFinite(v)) out += `<circle cx="${x(i)}" cy="${y(v)}" r="2.2" class="${si===0?'chart-point-a':'chart-point-b'}"/>`; });
     });
     const ticks = labels.length ? [0, Math.floor((labels.length-1)/2), labels.length-1] : [];
     ticks.forEach(i => { if (labels[i]) out += `<text x="${x(i)}" y="110" text-anchor="middle" class="chart-label">${labels[i]}</text>`; });
