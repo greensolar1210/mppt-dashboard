@@ -541,31 +541,38 @@
       }
 
       .page-footer {
-        text-align: center;
-        padding: 22px 12px 10px;
-        color: var(--muted);
-        font-size: 12.5px;
+        display: flex;
+        align-items: center !important;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+        padding: 8px 12px;
+        box-sizing: border-box;
+      }
+
+      .page-footer span {
         display: flex;
         align-items: center;
-        justify-content: center;
-        gap: 8px;
-        flex-wrap: wrap;
+        font-size: 13px;
+        line-height: 1;
+        margin: 0;
+        padding: 0;
+        white-space: nowrap;
       }
+
       .page-footer a {
-        display: inline-flex;
+        display: flex;
         align-items: center;
-        gap: 6px;
-        text-decoration: none;
-        color: inherit;
+        margin: 0;
+        padding: 0;
       }
-      .page-footer a:hover {
-        opacity: 0.85;
-      }
+
       .page-footer img {
-        height: 76px;
+        display: block;
+        height: 42px;
         width: auto;
+        max-width: 150px;
         object-fit: contain;
-        vertical-align: middle;
       }
 
       .dashboard-toolbar {
@@ -1121,12 +1128,8 @@
         background: var(--surface-raised);
       }
 
-    
-
-      /* ==========================================================
-         INGLO MPPT – selected interaction polish
-         Visual-only CSS: existing HTML IDs, handlers and logic stay intact.
-         ========================================================== */
+         /*INGLO MPPT – selected interaction polish
+         Visual-only CSS: existing HTML IDs, handlers and logic stay intact. */
       .settings-btn,
       .theme-btn,
       .dashboard-toolbar .apply-btn,
@@ -2280,10 +2283,8 @@ header {
 }
 
     
-/* =========================================================
-   REFINED LIGHT MODE (Clean Crisp Neutrals + Restrained Emerald & Slate)
-   Dark mode remains 100% untouched.
-   ========================================================= */
+/* REFINED LIGHT MODE (Clean Crisp Neutrals + Restrained Emerald & Slate)
+   Dark mode remains 100% untouched. */
 :root[data-theme="light"] {
   --bg: #f8fafc;
   --panel: #ffffff;
@@ -2607,7 +2608,47 @@ header {
 :root[data-theme="light"] .legend-bat { background: #059669; }
 :root[data-theme="light"] .legend-temp { background: #f59e0b; }
 
-    </style>
+    
+/* Header logo sizing refinement */
+.brand-logo {
+  width: 104px;
+  height: 48px;
+  flex: 0 0 104px;
+  object-fit: contain;
+}
+@media (max-width: 760px) {
+  .brand-logo {
+    width: 82px;
+    height: 44px;
+    flex-basis: 82px;
+  }
+}
+@media (max-width: 420px) {
+  .brand-logo {
+    width: 70px;
+    height: 40px;
+    flex-basis: 70px;
+  }
+}
+@media (max-width: 360px) {
+  .brand-logo {
+    width: 62px;
+    height: 38px;
+    flex-basis: 62px;
+  }
+}
+/* MPPT Table Header Enhancement */
+table thead th {
+    background-color: #e2e7ec !important;
+    color: #263746 !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.5px;
+    padding: 13px 10px !important;
+    text-transform: uppercase;
+    border-bottom: 1px solid #c5cdd5;
+}
+</style>
 <script src="https://cdn.jsdelivr.net/npm/exceljs/dist/exceljs.min.js"></script>
 <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
 </head>
@@ -2617,7 +2658,7 @@ header {
 <main class="main-content">
 <header>
 <div class="brand">
-<img class="brand-logo" src="inglo-logo (2).png"/>
+<img class="brand-logo" src="https://i.postimg.cc/SNv03LTH/logo.png" alt="INGLO"/>
 <div class="brand-text">
 <h1 class="brand-title">MPPT Dashboard</h1>
 <div class="sub">Smart Energy. Smarter Control</div>
@@ -2675,7 +2716,7 @@ header {
 <div class="error" id="filterMessage" style="display:none;"></div>
 <section class="panel combined-panel" id="recordsPanel" style="display:none;">
 <div class="panel-head">
-<h2>MPPT Records &amp; Details</h2>
+<h2>Recent Telemetry</h2>
 <span class="badge" id="recordCount">0 records</span>
 </div>
 <div id="tableError"></div>
@@ -2716,6 +2757,12 @@ header {
               </button>
 </div>
 </section>
+<footer class="page-footer">
+<span>© 2026 Powered by</span>
+<a href="https://www.inglo.in/" rel="noopener noreferrer" target="_blank" title="Visit INGLO website">
+<img alt="INGLO" src="https://i.postimg.cc/SNv03LTH/logo.png"/>
+</a>
+</footer>
 </main>
 <aside class="settings-panel" id="settingsPanel">
 <div class="settings-head">
@@ -2802,12 +2849,7 @@ header {
 </section>
 </aside>
 </div>
-<footer class="page-footer">
-<span>© 2026 Powered by</span>
-<a href="https://www.inglo.in/" rel="noopener noreferrer" target="_blank" title="Visit INGLO website">
-<img alt="INGLO" src="inglo-logo (2).png"/>
-</a>
-</footer>
+
 </div>
 
 
@@ -4652,7 +4694,7 @@ const rows = applyDisplayFilters(allRecords);
           render(apiRecords, []);
 
           $("status").textContent =
-            `LIVE • ${mysqlTotal} records`;
+            `MYSQL LIVE • ${mysqlTotal} matching records`;
 
           $("dot").className = "dot live";
 
@@ -4696,7 +4738,8 @@ const rows = applyDisplayFilters(allRecords);
             <div class="error">
               <b>Could not load MySQL data.</b><br>
               ${escapeHtml(error.message)}<br><br>
-              Check that the FastAPI backend is running and that the MySQL database is connected.
+              Check that FastAPI is running on
+              <b>127.0.0.1:8000</b> and that MySQL is connected.
             </div>
           `;
         } finally {
@@ -5345,4 +5388,5 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 })();
 </script></body>
+
 </html>
