@@ -5331,7 +5331,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const height = 120, left = 28, right = width - 10, top = 8, bottom = 91;
     const all = series.flatMap(s => s.values).filter(Number.isFinite);
     if (!all.length) {
-      svg.innerHTML = '<text x="50%" y="58" text-anchor="middle" class="chart-label">Waiting for telemetry data</text>';
+      svg.innerHTML = '<text x="50%" y="58" text-anchor="middle" class="chart-label">Waiting for data</text>';
       return;
     }
     let min = Math.min(...all), max = Math.max(...all);
