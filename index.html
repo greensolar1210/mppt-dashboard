@@ -2662,6 +2662,66 @@ html, body {
     min-height: 0 !important;
     padding-bottom: 0 !important;
 }
+
+/* Footer container matching the header */
+.page-footer {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 10px;
+
+    width: 100%;
+    box-sizing: border-box;
+
+    min-height: 66px;
+    margin-top: 14px !important;
+    margin-bottom: 0 !important;
+    padding: 10px 16px !important;
+
+    border: 1px solid #303c49 !important;
+    border-radius: 13px;
+
+    background: linear-gradient(
+        110deg,
+        rgba(22, 32, 44, .98),
+        rgba(12, 20, 29, .98)
+    );
+
+    box-shadow: 0 9px 28px rgba(0, 0, 0, .25);
+
+    color: var(--muted);
+}
+
+/* Footer logo */
+.page-footer img {
+    height: 43px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+
+/* Light theme */
+:root[data-theme="light"] .page-footer {
+    background: linear-gradient(110deg, #fff, #f2f5f8);
+    border-color: #d8e0e7 !important;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, .04);
+    color: #64748b;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    .page-footer {
+        min-height: 56px;
+        padding: 8px 10px !important;
+        gap: 7px;
+        font-size: 11px;
+    }
+
+    .page-footer img {
+        height: 34px;
+    }
+}
+
 </style>
 <script src="https://cdn.jsdelivr.net/npm/exceljs/dist/exceljs.min.js"></script>
 <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
