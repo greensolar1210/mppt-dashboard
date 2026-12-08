@@ -4617,6 +4617,12 @@ const rows = applyDisplayFilters(allRecords);
       };
 
       async function loadMySQLPage(page = 1) {
+
+      // Do not fetch any data until an IMEI is applied.
+        if (!filterApplied || !appliedIMEI) {
+          return;
+        }
+
         if (mysqlLoading) return;
 
         mysqlLoading = true;
@@ -4644,8 +4650,7 @@ const rows = applyDisplayFilters(allRecords);
             ),
           );
 
-          const wanted =
-            $("imeiInput")?.value.trim() || "";
+          const wanted = appliedIMEI;
 
           if (wanted) {
             url.searchParams.set("imei", wanted);
@@ -4891,8 +4896,9 @@ const rows = applyDisplayFilters(allRecords);
         if ($("dateToTop")) {
           $("dateToTop").value = customTo;
         }
-
-        loadMySQLPage(1);
+        if (filterApplied && appliedIMEI) {
+          loadMySQLPage(1);
+        }
       };
 
       // Date controls now query MySQL instead of filtering browser memory.
@@ -4969,12 +4975,11 @@ const rows = applyDisplayFilters(allRecords);
         }
       }, 30000);
 
-      // Dashboard telemetry comes from FastAPI/MySQL only.
-// Do not start a browser MQTT subscription.
+// Dashboard telemetry comes from FastAPI/MySQL only.
 mqttConnected = false;
 
-// Load telemetry from the database through FastAPI.
-loadMySQLPage(1);
+// Do not fetch dashboard data on initial page load.
+// Data will load only after Apply Filter is clicked.
 
     </script><script>
 /*FIX: EXPORT ALL FILTERED MYSQL RECORDS
